@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Panel | The Royal Perfume</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="admin-header">
+    <a href="index.html" class="nav-logo">The Royal Perfume</a>
+    <a href="index.html" class="back-link">&larr; Back to Store</a>
+  </header>
+
+  <main class="admin-main">
+    <h1 class="section-title" id="formTitle">Add New Product</h1>
+
+    <form class="admin-form" id="productForm">
+      <div class="admin-form-row">
+        <div class="form-group">
+          <label for="productName">Product Name</label>
+          <input type="text" id="productName" required>
+        </div>
+
+        <div class="form-group">
+          <label for="productPrice">Price ($)</label>
+          <input type="number" id="productPrice" min="1" step="1" required>
+        </div>
+      </div>
+
+      <div class="admin-form-row">
+        <div class="form-group">
+          <label for="productCategory">Category</label>
+          <select id="productCategory" required>
+            <option value="men">Men</option>
+            <option value="women">Women</option>
+            <option value="unisex">Unisex</option>
+            <option value="gift">Gift Set</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="productImage">Image URL</label>
+          <input type="url" id="productImage" placeholder="https://..." required>
+        </div>
+      </div>
+
+      <div class="admin-form-actions">
+        <button type="submit" class="btn btn-primary" id="submitBtn">Add Product</button>
+        <button type="button" class="btn btn-secondary" id="cancelEdit">Cancel</button>
+      </div>
+    </form>
+
+    <div class="admin-table-wrapper">
+      <table class="admin-table">
+        <thead>
+          <tr>
+            <th>Image</th>
+            <th>Name</th>
+            <th>Category</th>
+            <th>Price</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody id="productsTableBody"></tbody>
+      </table>
+      <p class="admin-empty" id="tableEmpty">No products yet. Add your first product above.</p>
+    </div>
+  </main>
+
+  <script src="js/store.js"></script>
+  <script src="js/admin.js"></script>
+</body>
+</html>

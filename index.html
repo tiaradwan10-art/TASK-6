@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Royal Perfume | Luxury Fragrances</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">The Royal Perfume</a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#products" class="nav-link">Products</a></li>
+        <li><a href="#categories" class="nav-link">Categories</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+        <li><a href="admin.html" class="nav-link">Admin</a></li>
+      </ul>
+
+      <div class="nav-icons">
+        <button class="cart-btn" id="cartBtn" aria-label="View cart">
+          Cart <span class="cart-count" id="cartCount">0</span>
+        </button>
+        <button class="menu-toggle" id="menuToggle" aria-label="Open menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <span class="hero-eyebrow">Est. Doha</span>
+      <h1 class="hero-title">The Royal Perfume</h1>
+      <p class="hero-slogan">Discover the Art of Luxury Fragrance</p>
+      <a href="#products" class="btn btn-primary" id="shopNowBtn">Shop Now</a>
+    </div>
+  </section>
+
+  <section class="products" id="products">
+    <div class="section-header">
+      <span class="section-eyebrow">Our Collection</span>
+      <h2 class="section-title">Signature Fragrances</h2>
+      <p class="section-text">Each bottle is crafted to tell a story of elegance and distinction.</p>
+    </div>
+
+    <div class="product-controls">
+      <div class="search-box">
+        <input type="text" id="searchInput" placeholder="Search for a fragrance...">
+      </div>
+
+      <div class="filter-buttons" id="filterButtons">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="men">Men</button>
+        <button class="filter-btn" data-filter="women">Women</button>
+        <button class="filter-btn" data-filter="unisex">Unisex</button>
+        <button class="filter-btn" data-filter="gift">Gift Sets</button>
+      </div>
+
+      <div class="sort-box">
+        <label for="sortSelect">Sort by price</label>
+        <select id="sortSelect">
+          <option value="default">Default</option>
+          <option value="price-asc">Low to High</option>
+          <option value="price-desc">High to Low</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="product-slider">
+      <button class="slider-arrow slider-prev" id="sliderPrev" aria-label="Previous products">&#10094;</button>
+
+      <div class="slider-viewport" id="sliderViewport">
+        <div class="slider-track" id="productSlider"></div>
+      </div>
+
+      <button class="slider-arrow slider-next" id="sliderNext" aria-label="Next products">&#10095;</button>
+    </div>
+
+    <p class="no-results" id="noResults">No fragrances match your search.</p>
+  </section>
+
+  <section class="categories" id="categories">
+    <div class="section-header">
+      <span class="section-eyebrow">Explore</span>
+      <h2 class="section-title">Shop by Category</h2>
+    </div>
+
+    <div class="category-grid">
+      <div class="category-card">
+        <img src="https://images.pexels.com/photos/7472986/pexels-photo-7472986.jpeg" alt="Men's perfume bottle">
+        <div class="category-overlay">
+          <h3>Men's Perfumes</h3>
+        </div>
+      </div>
+      <div class="category-card">
+        <img src="https://images.pexels.com/photos/13662407/pexels-photo-13662407.jpeg" alt="Women's perfume bottle">
+        <div class="category-overlay">
+          <h3>Women's Perfumes</h3>
+        </div>
+      </div>
+      <div class="category-card">
+        <img src="https://images.pexels.com/photos/12402366/pexels-photo-12402366.jpeg" alt="Unisex luxury perfume bottle">
+        <div class="category-overlay">
+          <h3>Unisex</h3>
+        </div>
+      </div>
+      <div class="category-card">
+        <img src="https://images.pexels.com/photos/20899863/pexels-photo-20899863.jpeg" alt="Perfume gift set">
+        <div class="category-overlay">
+          <h3>Gift Sets</h3>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <div class="about-image">
+      <img src="https://images.pexels.com/photos/28786299/pexels-photo-28786299.jpeg" alt="Woman holding a bottle of The Royal Perfume">
+    </div>
+    <div class="about-content">
+      <span class="section-eyebrow">Our Story</span>
+      <h2 class="section-title">About The Royal Perfume</h2>
+      <p>The Royal Perfume was founded on a simple belief: a fragrance should feel like a second skin. We work with skilled perfumers to craft scents that balance rare ingredients with modern elegance, creating bottles that are as beautiful as what they hold.</p>
+      <p>Every fragrance in our collection is made from premium, ethically sourced ingredients, blended in small batches to preserve quality and character. From the first spray to the lasting note, we design each perfume to be an experience of true luxury.</p>
+    </div>
+  </section>
+
+  <section class="why-us" id="why-us">
+    <div class="section-header">
+      <span class="section-eyebrow">Our Promise</span>
+      <h2 class="section-title">Why Choose Us</h2>
+    </div>
+
+    <div class="why-grid">
+      <div class="why-card">
+        <div class="why-icon">✦</div>
+        <h3>Premium Quality</h3>
+        <p>Rich, long-lasting fragrances crafted from the finest ingredients.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon">✦</div>
+        <h3>Authentic Products</h3>
+        <p>Every bottle is 100% genuine, sealed, and sourced responsibly.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon">✦</div>
+        <h3>Fast Delivery</h3>
+        <p>Your order is packaged with care and delivered right to your door.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon">✦</div>
+        <h3>Secure Payment</h3>
+        <p>Shop with confidence through our fully protected checkout.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="testimonials" id="testimonials">
+    <div class="section-header">
+      <span class="section-eyebrow">Reviews</span>
+      <h2 class="section-title">What Our Customers Say</h2>
+    </div>
+
+    <div class="testimonial-grid">
+      <div class="testimonial-card">
+        <p class="testimonial-text">"The scent lasts all day and the bottle looks stunning on my vanity. Truly a royal experience."</p>
+        <span class="testimonial-name">Layla Hassan</span>
+      </div>
+      <div class="testimonial-card">
+        <p class="testimonial-text">"I bought the Strong With You for my husband and he hasn't stopped wearing it since. Exceptional quality."</p>
+        <span class="testimonial-name">Sara Al-Emadi</span>
+      </div>
+      <div class="testimonial-card">
+        <p class="testimonial-text">"Fast delivery, elegant packaging, and a fragrance that gets compliments everywhere I go."</p>
+        <span class="testimonial-name">Omar Khalil</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="newsletter" id="newsletter">
+    <div class="newsletter-content">
+      <h2 class="section-title">Join Our Circle</h2>
+      <p>Subscribe for early access to new fragrances and exclusive offers.</p>
+      <form class="newsletter-form" id="newsletterForm">
+        <input type="email" placeholder="Enter your email address" id="newsletterEmail" required>
+        <button type="submit" class="btn btn-primary">Subscribe</button>
+      </form>
+      <p class="form-message" id="newsletterMessage"></p>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="section-header">
+      <span class="section-eyebrow">Get In Touch</span>
+      <h2 class="section-title">Contact Us</h2>
+    </div>
+
+    <div class="contact-container">
+      <div class="contact-info">
+        <h3>Visit or Reach Us</h3>
+        <p><strong>Address:</strong> West Bay, Doha, Qatar</p>
+        <p><strong>Phone:</strong> +974 4000 1234</p>
+        <p><strong>Email:</strong> theroyalperfume@gmail.com</p>
+        <p><strong>Hours:</strong> Sat–Thu, 10:00 AM – 10:00 PM</p>
+      </div>
+
+      <form class="contact-form" id="contactForm" novalidate>
+        <div class="form-group">
+          <label for="contactName">Full Name</label>
+          <input type="text" id="contactName" name="contactName">
+          <span class="error-message" id="nameError"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="contactEmail">Email Address</label>
+          <input type="email" id="contactEmail" name="contactEmail">
+          <span class="error-message" id="emailError"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="contactMessage">Message</label>
+          <textarea id="contactMessage" name="contactMessage" rows="5"></textarea>
+          <span class="error-message" id="messageError"></span>
+        </div>
+
+        <button type="submit" class="btn btn-primary">Send Message</button>
+        <p class="form-message" id="contactFormMessage"></p>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <h3>The Royal Perfume</h3>
+        <p>Discover the Art of Luxury Fragrance.</p>
+      </div>
+
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#products">Products</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a href="admin.html">Admin Panel</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-social">
+        <h4>Follow Us</h4>
+        <div class="social-icons">
+          <a href="#" aria-label="Instagram">IG</a>
+          <a href="#" aria-label="Facebook">FB</a>
+          <a href="#" aria-label="Twitter">TW</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 The Royal Perfume. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+
+  <div class="cart-panel" id="cartPanel">
+    <div class="cart-header">
+      <h3>Your Cart</h3>
+      <button class="cart-close" id="cartClose" aria-label="Close cart">&times;</button>
+    </div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-footer">
+      <p class="cart-total">Total: <span id="cartTotal">$0</span></p>
+    </div>
+  </div>
+  <div class="cart-backdrop" id="cartBackdrop"></div>
+
+  <script src="js/store.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
